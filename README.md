@@ -1,6 +1,6 @@
 # MasterChef
 
-An AI-powered recipe generator. Enter the ingredients you have on hand and get a structured, ready-to-cook recipe — including prep time, step-by-step instructions, and tips.
+An AI-powered recipe generator. Enter the ingredients you have on hand and get a structured, ready-to-cook recipe including prep time, step-by-step instructions, and tips.
 
 ## Tech Stack
 

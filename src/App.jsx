@@ -83,11 +83,11 @@ function App() {
 
         <div className="flex flex-col items-center gap-3 px-6 pt-6 pb-5">
           <div className="flex items-center justify-center w-24 h-24 rounded-full bg-[rgba(201,138,20,0.08)] ring-2 ring-[rgba(201,138,20,0.25)] shadow-[0_0_28px_rgba(201,138,20,0.25)]">
-            <img
-              src="/logo.png"
-              alt="MasterChef logo"
-              className="w-18 h-18 object-contain drop-shadow-[0_3px_10px_rgba(0,0,0,0.5)]"
-            />
+              <img
+                src="/logo.png"
+                alt="MasterChef logo"
+                className="w-18 h-18 object-contain drop-shadow-[0_3px_10px_rgba(0,0,0,0.5)] transition-transform duration-700 ease-in-out group-hover:scale-110 animate-[zoomInOut_1.6s_ease-in-out_infinite]"
+              />
           </div>
 
           <h1 className="m-0 font-chalk text-[clamp(2.4rem,7vw,3.8rem)] font-bold leading-none text-white tracking-[0.04em]">
